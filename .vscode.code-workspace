@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../sampak-frontend/.vscode"
+		},
+		{
+			"path": "../sampak-frontend/app"
+		},
+		{
+			"path": "../sampak-frontend/assets"
+		},
+		{
+			"path": "../sampak-frontend/styles"
+		}
+	]
+}
